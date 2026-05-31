@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<!-- saved from url=(0026) -->
+<!-- saved from url=(0025)https://genius.tooee.org/ -->
 <html lang="ko"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 <meta content="width=device-width, initial-scale=1.0" name="viewport">
 <title>뚜이 지니어스 — 코딩으로 별까지</title>
@@ -56,6 +56,12 @@ body::before { content:''; position:fixed; inset:0; background:radial-gradient(e
 .page.w8::before { background:#d97706; }
 .page.w9::before { background:#dc2626; }
 .page.w10::before { background:linear-gradient(180deg,#f59e0b,#ef4444); }
+.page.w11::before { background:#8b5cf6; }
+.w11 .week-label { background:#8b5cf6; }
+.page.w12::before { background:#8b5cf6; }
+.w12 .week-label { background:#8b5cf6; }
+.page.w13::before { background:#8b5cf6; }
+.w13 .week-label { background:#8b5cf6; }
 
 /* COVER */
 .cover-page { max-width:calc(100% - 80px); margin:60px auto 40px; background:linear-gradient(135deg,#0f1128 0%,#1a1640 40%,#0c1a3a 100%); border-radius:16px; padding:80px 56px; text-align:center; position:relative; overflow:hidden; box-shadow:0 8px 60px rgba(0,0,0,0.5); }
@@ -707,6 +713,9 @@ body.print-mode .w7 .week-label { color: #059669 !important; }
 body.print-mode .w8 .week-label { color: #d97706 !important; }
 body.print-mode .w9 .week-label { color: #dc2626 !important; }
 body.print-mode .w10 .week-label { color: #f59e0b !important; }
+body.print-mode .w11 .week-label { color: #8b5cf6 !important; }
+body.print-mode .w12 .week-label { color: #8b5cf6 !important; }
+body.print-mode .w13 .week-label { color: #8b5cf6 !important; }
 
 /* 박스류 */
 body.print-mode .activity  { background: #fff !important; border-left: 4px solid #3a6df0 !important; }
@@ -821,6 +830,9 @@ body.print-mode .block-code { background: #fff !important; border: 1px solid #cc
   .w8 .week-label { color: #d97706 !important; }
   .w9 .week-label { color: #dc2626 !important; }
   .w10 .week-label { color: #f59e0b !important; }
+.w11 .week-label { color: #8b5cf6 !important; }
+.w12 .week-label { color: #8b5cf6 !important; }
+.w13 .week-label { color: #8b5cf6 !important; }
 
   /* 챕터 왼쪽 색상 선 유지 */
   .page::before { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
@@ -852,8 +864,60 @@ body.print-mode .block-code { background: #fff !important; border: 1px solid #cc
     margin: 0;
   }
 }
+
+.prep-tags{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 16px;}
+.pt{font-size:14px;font-weight:700;border-radius:6px;padding:4px 11px;color:#fff;}
+.pt-var{background:#FF8C1A;}
+.pt-list{background:#FF661A;}
+.pt-cloud{background:#9966FF;}
+.pt-tool{background:#F56B81;}
+
+  }
+  .subtitle{color:#888;font-size:16px;margin:0 0 8px;}
+  }
+  .scene-break{text-align:center;color:#c9c4b8;font-size:20px;letter-spacing:8px;margin:34px 0;}
+  }
+  .finale{background:linear-gradient(135deg,#0f1128,#1a1640);border-radius:12px;
+    padding:40px;margin:40px 0;text-align:center;color:#fff;}
+  }
+  .finale .star{font-size:44px;margin-bottom:14px;}
+  }
+  .finale .ttl{font-family:var(--serif);font-size:24px;font-weight:700;}
+  }
+  .finale .done{margin-top:10px;color:#f0a030;font-size:18px;letter-spacing:2px;}
+  }
+  .finale .bar{margin-top:8px;font-family:var(--mono);font-size:15px;color:rgba(255,255,255,0.7);}
+  }
+  .closing{text-align:center;font-style:italic;color:#888;margin-top:30px;font-family:var(--serif);}
+
+.nav-week-link { text-decoration:none; display:block; color:inherit; }
+.nav-week-link:hover .nav-week { background:rgba(255,255,255,0.14); }
 </style>
 <style id="font-size-style">
+    .page, .cover-page {
+      font-size: 18px !important;
+    }
+    .page p, .page li, .cover-page p,
+    .story, .dialogue,
+    .tg-link, .warning, .tip,
+    .activity, .challenge,
+    .compare-table td, .compare-table th,
+    .summary-row, .summary-desc, .summary-code,
+    .teaser p, .energy-bar-title,
+    .cover-author, .cover-author strong,
+    .nav-link { font-size: 18px !important; }
+
+    h1, .cover-title           { font-size: 48px !important; }
+    h2                         { font-size: 28px !important; }
+
+    .code-block, .result-box,
+    .block-code,
+    .block-code .b-flag, .block-code .b-say,
+    .block-code .b-ask,  .block-code .b-if,
+    .block-code .b-loop, .block-code .b-var, .block-code .b-list,
+    .block-code .b-op,   .block-code .b-define, .block-code .b-define-hat,
+    .block-code .b-auto, .block-code .b-stop { font-size: 16px !important; }
+  </style><style id="font-size-style">
     .page, .cover-page {
       font-size: 18px !important;
     }
@@ -1017,7 +1081,7 @@ body.print-mode .block-code { background: #fff !important; border: 1px solid #cc
 <!-- 인쇄 모드 종료 버튼 -->
 <button id="exitPrintBtn" onclick="togglePrintMode()" style="display:none;position:fixed;top:16px;right:24px;z-index:300;align-items:center;gap:8px;background:#e53e3e;color:#fff;border:none;border-radius:10px;padding:10px 18px;font-size:16px;font-weight:600;cursor:pointer;box-shadow:0 4px 16px rgba(229,62,62,0.4);font-family:var(--sans);">✕ 인쇄모드 종료</button>
 <nav class="sidebar">
-<div class="sidebar-title">뚜이 지니어스<br><span>코딩으로 별까지</span><br><span style="font-size:20px;color:#ff4444;font-weight:700;">9th Edition</span></div>
+<div class="sidebar-title">뚜이 지니어스<br><span>코딩으로 별까지</span><br><span style="font-size:20px;color:#ff4444;font-weight:700;">11th Edition</span></div>
 <div class="week-nav">
 <a class="week-btn" href="#w0-pro" onclick="var e=document.getElementById(&#39;nav-w0&#39;);e.closest(&#39;.sidebar&#39;).scrollTop=e.offsetTop-80">0주</a>
 <a class="week-btn" href="#w1-1" onclick="var e=document.getElementById(&#39;nav-w1&#39;);e.closest(&#39;.sidebar&#39;).scrollTop=e.offsetTop-80">1주</a>
@@ -1030,11 +1094,15 @@ body.print-mode .block-code { background: #fff !important; border: 1px solid #cc
 <a class="week-btn" href="#w8-1" onclick="var e=document.getElementById(&#39;nav-w8&#39;);e.closest(&#39;.sidebar&#39;).scrollTop=e.offsetTop-80">8주</a>
 <a class="week-btn" href="#w9-1" onclick="var e=document.getElementById(&#39;nav-w9&#39;);e.closest(&#39;.sidebar&#39;).scrollTop=e.offsetTop-80">9주</a>
 <a class="week-btn" href="#w10-1" onclick="var e=document.getElementById(&#39;nav-w10&#39;);e.closest(&#39;.sidebar&#39;).scrollTop=e.offsetTop-80">10주</a>
+
+<a class="week-btn" href="#w11-1" onclick="var e=document.getElementById(&#39;nav-w11&#39;);e.closest(&#39;.sidebar&#39;).scrollTop=e.offsetTop-80">★1</a>
+<a class="week-btn" href="#w12-1" onclick="var e=document.getElementById(&#39;nav-w12&#39;);e.closest(&#39;.sidebar&#39;).scrollTop=e.offsetTop-80">★2</a>
+<a class="week-btn" href="#w13-1" onclick="var e=document.getElementById(&#39;nav-w13&#39;);e.closest(&#39;.sidebar&#39;).scrollTop=e.offsetTop-80">★3</a>
 </div>
 <div class="nav-section">
 <a class="nav-link" href="#cover">📖 표지</a>
 <a class="nav-link" href="#toc">📚 차례</a>
-<div class="nav-week" id="nav-w0">Week 0 — 먼 별의 이야기</div>
+<a class="nav-week-link" href="#w0-pro"><div class="nav-week" id="nav-w0">Week 0 — 먼 별의 이야기</div></a>
 <a class="nav-link" href="#w0-pro">프롤로그</a>
 <a class="nav-link" href="#w0-1">1장. 전기 상자</a>
 <a class="nav-link" href="#w0-2">2장. 0과 1로 말하기</a>
@@ -1049,7 +1117,7 @@ body.print-mode .block-code { background: #fff !important; border: 1px solid #cc
 <a class="nav-link" href="#w0-7-a2" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">첫 블록 끼우기</a>
 <a class="nav-link" href="#w0-7-a3" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">이름 물어보기</a>
 <a class="nav-link" href="#w0-8">8장. 여행의 시작</a>
-<div class="nav-week" id="nav-w1">Week 1 — 뚜이를 만나다</div>
+<a class="nav-week-link" href="#w1-1"><div class="nav-week" id="nav-w1">Week 1 — 뚜이를 만나다</div></a>
 <a class="nav-link" href="#w1-1">1장. 시소 밑의 생쥐</a>
 <a class="nav-link" href="#w1-1-a1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">통신 장치 복구 미션</a>
 <a class="nav-link" href="#w1-1-a2" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">여러 문장 출력하기</a>
@@ -1067,7 +1135,7 @@ body.print-mode .block-code { background: #fff !important; border: 1px solid #cc
 <a class="nav-link" href="#w1-4-a1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">★ 우주 프로필 카드</a>
 <a class="nav-link" href="#w1-4-c1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">실전 ① 아침 인사 방송 프로그램</a>
 <a class="nav-link" href="#w1-4-c2" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">실전 ② 분실물 접수 프로그램</a>
-<div class="nav-week" id="nav-w2">Week 2 — 뚜이의 선택</div>
+<a class="nav-week-link" href="#w2-1"><div class="nav-week" id="nav-w2">Week 2 — 뚜이의 선택</div></a>
 <a class="nav-link" href="#w2-1">1장. 놀이공원 가는 길</a>
 <a class="nav-link" href="#w2-1-a1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">보온병 온도 판단하기</a>
 <a class="nav-link" href="#w2-1-a2" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">세 가지로 나누기 + "그리고" 블록</a>
@@ -1082,7 +1150,7 @@ body.print-mode .block-code { background: #fff !important; border: 1px solid #cc
 <a class="nav-link" href="#w2-4-a2" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">내일 놀이공원 갈 수 있을까? — "이(가) 아니다"</a>
 <a class="nav-link" href="#w2-4-c1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">실전 ① 급식 알레르기 확인</a>
 <a class="nav-link" href="#w2-4-c2" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">실전 ② 집에서 혼날 확률</a>
-<div class="nav-week" id="nav-w3">Week 3 — 반복의 힘</div>
+<a class="nav-week-link" href="#w3-1"><div class="nav-week" id="nav-w3">Week 3 — 반복의 힘</div></a>
 <a class="nav-link" href="#w3-1">1장. 뚜이의 벌 서기</a>
 <a class="nav-link" href="#w3-1-a1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">반복 블록으로 100번 쓰기</a>
 <a class="nav-link" href="#w3-1-a2" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">번호 붙은 반성문</a>
@@ -1098,7 +1166,7 @@ body.print-mode .block-code { background: #fff !important; border: 1px solid #cc
 <a class="nav-link" href="#w3-4-a1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">★ 발사 최종 점검</a>
 <a class="nav-link" href="#w3-4-c1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">실전 ① 시험 타이머</a>
 <a class="nav-link" href="#w3-4-c2" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">실전 ② 구구단 시험지 생성기</a>
-<div class="nav-week" id="nav-w4">Week 4 — 게임의 세계</div>
+<a class="nav-week-link" href="#w4-1"><div class="nav-week" id="nav-w4">Week 4 — 게임의 세계</div></a>
 <a class="nav-link" href="#w4-1">1장. 뚜이의 심심병</a>
 <a class="nav-link" href="#w4-1-a1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">주사위 굴리기!</a>
 <a class="nav-link" href="#w4-1-a2" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">동전 던지기!</a>
@@ -1111,7 +1179,7 @@ body.print-mode .block-code { background: #fff !important; border: 1px solid #cc
 <a class="nav-link" href="#w4-4">4장. 최고 기록에 도전!</a>
 <a class="nav-link" href="#w4-4-a1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">종합 게임: UP &amp; DOWN + 기록 도전!</a>
 <a class="nav-link" href="#w4-4-c1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">실전 ① ☁️ 반 전체 의견 수렴기</a>
-<div class="nav-week" id="nav-w5">Week 5 — 나만의 도구</div>
+<a class="nav-week-link" href="#w5-1"><div class="nav-week" id="nav-w5">Week 5 — 나만의 도구</div></a>
 <a class="nav-link" href="#w5-1">1장. 축제 안내문</a>
 <a class="nav-link" href="#w5-1-a1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">별줄 도구 → 축제 안내문</a>
 <a class="nav-link" href="#w5-1-a2" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">박수 도구 → 시상식</a>
@@ -1125,7 +1193,7 @@ body.print-mode .block-code { background: #fff !important; border: 1px solid #cc
 <a class="nav-link" href="#w5-4-a1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">★ 축제 부스 프로그램</a>
 <a class="nav-link" href="#w5-4-c1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">실전 ① 우리 반 상장 만들기</a>
 <a class="nav-link" href="#w5-4-c2" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">실전 ② 축제 수익 정산</a>
-<div class="nav-week" id="nav-w6">Week 6 — 우주 배낭</div>
+<a class="nav-week-link" href="#w6-1"><div class="nav-week" id="nav-w6">Week 6 — 우주 배낭</div></a>
 <a class="nav-link" href="#w6-1">1장. 변수가 너무 많아!</a>
 <a class="nav-link" href="#w6-1-a1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">변수 5개 대신, 리스트 1개로!</a>
 <a class="nav-link" href="#w6-1-a2" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">리스트에서 원하는 항목 꺼내기</a>
@@ -1140,7 +1208,7 @@ body.print-mode .block-code { background: #fff !important; border: 1px solid #cc
 <a class="nav-link" href="#w6-5-a1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">★ 단어 섞기 게임</a>
 <a class="nav-link" href="#w6-5-c1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">실전 ① 급식실 줄 서기 (대기열) 프로그램</a>
 <a class="nav-link" href="#w6-5-c2" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">실전 ② 도서관 책 대출/반납 프로그램</a>
-<div class="nav-week" id="nav-w7">Week 7 — 항법 데이터베이스</div>
+<a class="nav-week-link" href="#w7-1"><div class="nav-week" id="nav-w7">Week 7 — 항법 데이터베이스</div></a>
 <a class="nav-link" href="#w7-1">1장. 엉망진창 별 지도</a>
 <a class="nav-link" href="#w7-1-a1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">점수를 작은 순서대로 정렬하기</a>
 <a class="nav-link" href="#w7-1-a2" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">이름과 점수를 함께 정렬 — 쌍정렬</a>
@@ -1152,7 +1220,7 @@ body.print-mode .block-code { background: #fff !important; border: 1px solid #cc
 <a class="nav-link" href="#w7-4-a1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">좋아하는 별 모으기 — 저장하고 불러오기</a>
 <a class="nav-link" href="#w7-5">5장. 항법 데이터베이스 복구!</a>
 <a class="nav-link" href="#w7-5-a1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">★ 별 카탈로그 시스템</a>
-<div class="nav-week" id="nav-w8">Week 8 — 암호 해독</div>
+<a class="nav-week-link" href="#w8-1"><div class="nav-week" id="nav-w8">Week 8 — 고향에서 온 메시지</div></a>
 <a class="nav-link" href="#w8-1">1장. 신호가 닿았어!</a>
 <a class="nav-link" href="#w8-1-a1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">고향 암호 해독기</a>
 <a class="nav-link" href="#w8-1-a2" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">외계 메시지 정리하기</a>
@@ -1164,7 +1232,7 @@ body.print-mode .block-code { background: #fff !important; border: 1px solid #cc
 <a class="nav-link" href="#w8-4-a1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">맞춤법 간이 검사기</a>
 <a class="nav-link" href="#w8-5">5장. 고향에 답장 보내기</a>
 <a class="nav-link" href="#w8-3-c1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">실전 ① 리스트로 만드는 맞춤법 검사기</a>
-<div class="nav-week" id="nav-w9">Week 9 — 자동 조종</div>
+<a class="nav-week-link" href="#w9-1"><div class="nav-week" id="nav-w9">Week 9 — 자동 조종</div></a>
 <a class="nav-link" href="#w9-1">1장. 키보드를 빌려줄게</a>
 <a class="nav-link" href="#w9-1-a1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">마우스 이동하기</a>
 <a class="nav-link" href="#w9-1-a2" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">마우스 이동 + 클릭 → 드래그!</a>
@@ -1182,16 +1250,23 @@ body.print-mode .block-code { background: #fff !important; border: 1px solid #cc
 <a class="nav-link" href="#w9-5">5장. ☁️ 협동 자동화</a>
 <a class="nav-link" href="#w9-5-a1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">☁️ 협동 자동화 미션</a>
 <a class="nav-link" href="#w9-6">6장. 마지막 시스템...</a>
-<div class="nav-week" id="nav-w10">Week 10 — 발사!</div>
+<a class="nav-week-link" href="#w10-1"><div class="nav-week" id="nav-w10">Week 10 — 발사!</div></a>
 <a class="nav-link" href="#w10-1">1장. 마지막 미션</a>
-<a class="nav-link" href="#w10-2">2장. 기억 점검</a>
-<a class="nav-link" href="#w10-2-a1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">기억 점검 퀴즈</a>
-<a class="nav-link" href="#w10-3">3장. 발사 카운트다운</a>
-<a class="nav-link" href="#w10-3-a1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">발사 카운트다운 시스템</a>
-<a class="nav-link" href="#w10-4">4장. 종합 프로젝트</a>
-<a class="nav-link" href="#w10-5">5장. 뚜이에게 보내는 편지</a>
-<a class="nav-link" href="#w10-5-a1" style="color:#f0a030;opacity:0.7;font-size:15px;padding-left:24px;">☁️ 메시지 보드</a>
-<a class="nav-link" href="#w10-6">6~7장. 기억 / 발사</a>
+<a class="nav-link" href="#w10-2">2장. 지니어스</a>
+<a class="nav-link" href="#w10-3">3장. 발사</a>
+<a class="nav-week-link" href="#w11-1"><div class="nav-week" id="nav-w11">★ 보너스 1 — 세 친구에게 묻다</div></a>
+<a class="nav-link" href="#w11-2">1장. 프로그램 준비하기</a>
+<a class="nav-link" href="#w11-3">2장. 크롬 열고 새 탭 열기</a>
+<a class="nav-link" href="#w11-4">3장. 세 AI에게 질문하기</a>
+<a class="nav-link" href="#w11-5">4장. 답변 받아 종합하기</a>
+<a class="nav-week-link" href="#w12-1"><div class="nav-week" id="nav-w12">★ 보너스 2 — 오늘의 주인공</div></a>
+<a class="nav-link" href="#w12-2">1장. 난수로 뽑기</a>
+<a class="nav-link" href="#w12-3">2장. 추첨 도구를 만들다</a>
+<a class="nav-link" href="#w12-4">3장. 추첨하고, 완성</a>
+<a class="nav-week-link" href="#w13-1"><div class="nav-week" id="nav-w13">★ 보너스 3 — 새 학기 새 자리</div></a>
+<a class="nav-link" href="#w13-2">1장. 메인 프로그램</a>
+<a class="nav-link" href="#w13-3">2장. 자리섞기 도구</a>
+<a class="nav-link" href="#w13-4">3장. 자리보여주기 도구</a>
 </div>
 </nav>
 <button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0})" style="display: flex;">↑</button>
@@ -1229,6 +1304,9 @@ body.print-mode .block-code { background: #fff !important; border: 1px solid #cc
 <a href="#w8-1" style="text-decoration:none;display:block;padding:14px 8px;background:#d97706;color:#fff;border-radius:10px;text-align:center;font-weight:700;font-size:18px;box-shadow:0 2px 6px rgba(0,0,0,0.2);"><div>WEEK 8</div><div style="font-size:13px;font-weight:400;margin-top:4px;opacity:0.9;">고향에서 온 메시지</div></a>
 <a href="#w9-1" style="text-decoration:none;display:block;padding:14px 8px;background:#dc2626;color:#fff;border-radius:10px;text-align:center;font-weight:700;font-size:18px;box-shadow:0 2px 6px rgba(0,0,0,0.2);"><div>WEEK 9</div><div style="font-size:13px;font-weight:400;margin-top:4px;opacity:0.9;">자동 조종</div></a>
 <a href="#w10-1" style="text-decoration:none;display:block;padding:14px 8px;background:#ef4444;color:#fff;border-radius:10px;text-align:center;font-weight:700;font-size:18px;box-shadow:0 2px 6px rgba(0,0,0,0.2);"><div>WEEK 10</div><div style="font-size:13px;font-weight:400;margin-top:4px;opacity:0.9;">발사!</div></a>
+<a href="#w11-1" style="text-decoration:none;display:block;padding:14px 8px;background:#8b5cf6;color:#fff;border-radius:10px;text-align:center;font-weight:700;font-size:18px;box-shadow:0 2px 6px rgba(0,0,0,0.2);"><div>★ 보너스 1</div><div style="font-size:13px;font-weight:400;margin-top:4px;opacity:0.9;">세 친구에게 묻다</div></a>
+<a href="#w12-1" style="text-decoration:none;display:block;padding:14px 8px;background:#8b5cf6;color:#fff;border-radius:10px;text-align:center;font-weight:700;font-size:18px;box-shadow:0 2px 6px rgba(0,0,0,0.2);"><div>★ 보너스 2</div><div style="font-size:13px;font-weight:400;margin-top:4px;opacity:0.9;">오늘의 주인공</div></a>
+<a href="#w13-1" style="text-decoration:none;display:block;padding:14px 8px;background:#8b5cf6;color:#fff;border-radius:10px;text-align:center;font-weight:700;font-size:18px;box-shadow:0 2px 6px rgba(0,0,0,0.2);"><div>★ 보너스 3</div><div style="font-size:13px;font-weight:400;margin-top:4px;opacity:0.9;">새 학기 새 자리</div></a>
 </div>
 </div>
 </div>
@@ -1247,6 +1325,9 @@ body.print-mode .block-code { background: #fff !important; border: 1px solid #cc
 <tr><td style="padding:10px 0;color:#d97706;font-weight:700;"><a href="#w8-1" style="text-decoration:none;color:inherit;display:block;color:#d97706;">WEEK 8</a></td><td style="padding:10px 0;"><a href="#w8-1" style="text-decoration:none;color:inherit;display:block;">고향에서 온 메시지</a></td></tr>
 <tr><td style="padding:10px 0;color:#dc2626;font-weight:700;"><a href="#w9-1" style="text-decoration:none;color:inherit;display:block;color:#dc2626;">WEEK 9</a></td><td style="padding:10px 0;"><a href="#w9-1" style="text-decoration:none;color:inherit;display:block;">자동 조종</a></td></tr>
 <tr><td style="padding:10px 0;color:#ef4444;font-weight:700;"><a href="#w10-1" style="text-decoration:none;color:inherit;display:block;color:#ef4444;">WEEK 10</a></td><td style="padding:10px 0;"><a href="#w10-1" style="text-decoration:none;color:inherit;display:block;">발사!</a></td></tr>
+<tr><td style="padding:10px 0;color:#8b5cf6;font-weight:700;"><a href="#w11-1" style="text-decoration:none;color:inherit;display:block;color:#8b5cf6;">★ 보너스 1</a></td><td style="padding:10px 0;"><a href="#w11-1" style="text-decoration:none;color:inherit;display:block;">세 친구에게 묻다</a></td></tr>
+<tr><td style="padding:10px 0;color:#8b5cf6;font-weight:700;"><a href="#w12-1" style="text-decoration:none;color:inherit;display:block;color:#8b5cf6;">★ 보너스 2</a></td><td style="padding:10px 0;"><a href="#w12-1" style="text-decoration:none;color:inherit;display:block;">오늘의 주인공</a></td></tr>
+<tr><td style="padding:10px 0;color:#8b5cf6;font-weight:700;"><a href="#w13-1" style="text-decoration:none;color:inherit;display:block;color:#8b5cf6;">★ 보너스 3</a></td><td style="padding:10px 0;"><a href="#w13-1" style="text-decoration:none;color:inherit;display:block;">새 학기 새 자리</a></td></tr>
 </tbody></table>
 </div>
 <!-- ═══ WEEK 0 ═══ -->
@@ -3831,293 +3912,621 @@ A의 키 입력이 ☁️ 클라우드로 날아가서 B의 키보드를 자동�
 <div class="page w10" id="w10-1">
 <span class="week-label">Week 10</span>
 <h1>발사!</h1>
+<p class="subtitle">— 뚜이 지니어스, 마지막 이야기</p>
 <h2>1장. 마지막 미션</h2>
 <div class="story">
-<p>뚜이가 오늘따라 조용했어요.<br>
-    평소에 수다쟁이였던 뚜이가, 키보드를 무릎 위에 올려놓고 하늘만 바라보고 있었어요.</p>
-<div class="dialogue">
-<p>"뚜이야? 괜찮아?"</p>
-<p>"......"</p>
-<p>"오늘이 마지막이야."</p>
-<p>"마지막?"</p>
-<p>"마지막 시스템. 기억 장치.<br>
+
+    <p>뚜이가 오늘따라 조용했어요. 평소엔 수다쟁이였던 뚜이가, 키보드를 무릎 위에
+    올려놓고 하늘만 바라보고 있었어요.</p>
+
+    <div class="dialogue">
+      <p>"뚜이야? 괜찮아?"</p>
+      <p>"......"</p>
+      <p>"오늘이 마지막이야."</p>
+      <p>"마지막?"</p>
+      <p>"마지막 시스템. 기억 장치.<br>
       이게 고쳐지면 에너지가 100%가 돼. 그러면 나는..."</p>
-<p>"집에 가는 거지?"</p>
-<p>"...응."</p>
-</div>
-<p>잠시 침묵이 흘렀어요. 그리고 한 아이가 밝게 웃으며 말했어요.</p>
-<div class="dialogue">
-<p>"그러면 빨리 고치자! 뚜이 집에 보내줘야지!"</p>
-<p>"맞아! 우리가 고쳐줄게!"</p>
-</div>
-<p>뚜이가 코를 킁킁거렸어요.</p>
-<div class="dialogue">
-<p>"기억 장치를 고치려면, 내 기억을 하나씩 되살려야 해.<br>
-      지난 9주 동안 배운 것들... 기억하지?"</p>
-</div>
-</div>
+      <p>"집에 가는 거지?"</p>
+      <p>"...응."</p>
+    </div>
+
+    <p>잠시 침묵이 흘렀어요. 그리고 한 아이가 밝게 웃으며 말했어요.</p>
+
+    <div class="dialogue">
+      <p>"그러면 빨리 고치자! 뚜이 집에 보내줘야지!"</p>
+      <p>"맞아! 우리가 고쳐줄게!"</p>
+    </div>
+
+    <p>뚜이가 코를 킁킁거렸어요.</p>
+
+    <div class="dialogue">
+      <p>"기억 장치를 고치려면, 내 기억을 하나씩 되살려야 해.<br>
+      지난 9주 동안 함께 배운 것들... 기억하지?"</p>
+    </div>
+
+    <div class="scene-break">· · ·</div>
+
+    <p>아이들은 뚜이의 기억을 하나하나 되짚었어요. 1주차부터 9주차까지, 함께 고친
+    시스템을 차례로 떠올렸어요. 기억을 하나씩 맞출 때마다 뚜이의 눈이 조금씩
+    밝아졌어요.</p>
+
+    <div class="dialogue">
+      <p>"말하기... 맞아, 내가 처음으로 말할 수 있었던 날.<br>
+      만약... 뜨거운 보온병을 만진 날.<br>
+      반복... 반성문을 100번 쓰던 날.<br>
+      난수... 가위바위보에서 친구한테 진 날."</p>
+      <p>"너희와 보낸 시간이... 전부 기억나."</p>
+    </div>
+
+    <p>흐릿하던 기억이 하나씩 또렷해졌어요. 에너지 게이지가 천천히 차오르기
+    시작했어요.</p>
+
+    <div class="scene-break">· · ·</div>
+
+    <p>기억이 거의 돌아오자, 뚜이가 자리에서 일어났어요.</p>
+
+    <div class="dialogue">
+      <p>"발사 준비가 끝나기 전에, 마지막으로 하나만 더 부탁할게.<br>
+      너희가 직접 만들고 싶은 것을 하나 만들어 줘.<br>
+      게임이든, 도구든, 장난이든 — 아무거나 좋아.<br>
+      10주 동안 배운 걸 너희 마음대로 합쳐서!"</p>
+    </div>
+
+    <p>아이들은 저마다 만들고 싶은 것을 떠올렸어요. 어떤 아이는 행성을 탐험하는
+    게임을, 어떤 아이는 자동으로 시간표와 알림을 띄우는 프로그램을, 또 어떤
+    아이는 뚜이와 보낸 추억을 퀴즈로 만들었어요.</p>
+
+    <p>뚜이는 모든 발표를 가만히 지켜보았어요. 키보드를 꼭 안은 채, 웃으면서,
+    때때로 눈물을 닦으면서.</p>
+
+    <div class="scene-break">· · ·</div>
+
+    <p>발표가 끝나자, 뚜이가 빈 화면 하나를 열었어요.</p>
+
+    <div class="dialogue">
+      <p>"나 곧 떠나야 해. 그 전에... 너희한테 부탁이 하나 있어.<br>
+      여기에 하고 싶은 말을 한 마디씩 남겨 줘.<br>
+      내가 우주에서도 볼 수 있도록."</p>
+    </div>
+
+    <p>교실이 조용해졌어요. 아이들이 한 명씩 다가가 짧은 인사를 남겼어요. 화면에
+    편지가 하나씩 쌓여 갔어요.</p>
+
+    <div class="dialogue">
+      <p>"고마워."</p>
+      <p>"정말... 정말 고마워."</p>
+    </div>
+
+    </div>
 </div>
 <div class="page w10" id="w10-2">
 <span class="week-label">Week 10</span>
-<h1>2장. 기억 점검</h1>
+<h1>2장. 지니어스</h1>
 <div class="story">
-<div class="dialogue"><p>"좋아! 하나씩 확인해 볼게.<br>1주차부터 9주차까지 고친 시스템을 점검하자!"</p></div><div class="dialogue">
-<p>"내가 질문을 낼 테니 대답해 줘!"</p>
-</div></div>
-<div class="activity" id="w10-2-a1"><div class="activity-title">기억 점검 퀴즈<br><span class="tg-link">📎 <a href="https://genius.tooee.org/week10-1.tg">week10-1.tg</a></span></div>
-<div class="warning">⚠ [문제] 리스트, [정답] 리스트, [점수], [번호] 변수를 먼저 만들어 두세요.</div>
-<div class="block-code"><div><span class="b-flag"><span style="color:#4CBF56;font-size:1.1em;">⚑</span> 클릭했을 때</span></div><div><span class="b-list"><span class="pill-list-dd">문제 ▼ 전체</span> 삭제</span></div><div><span class="b-list"><span class="pill-list-dd">정답 ▼ 전체</span> 삭제</span></div><div><span class="b-list"><span class="pill-str">1주차: 글자를 화면에 보여주는 블록은?</span> 을(를) <span class="pill-list-dd">문제 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">말하기</span> 을(를) <span class="pill-list-dd">정답 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">2주차: 조건에 따라 다르게 행동하는 블록은?</span> 을(를) <span class="pill-list-dd">문제 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">만약</span> 을(를) <span class="pill-list-dd">정답 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">3주차: 같은 코드를 여러 번 실행하는 블록은?</span> 을(를) <span class="pill-list-dd">문제 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">반복</span> 을(를) <span class="pill-list-dd">정답 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">4주차: 예측할 수 없는 숫자를 만드는 블록은?</span> 을(를) <span class="pill-list-dd">문제 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">난수</span> 을(를) <span class="pill-list-dd">정답 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">5주차: 코드를 묶어 이름을 붙이는 블록은?</span> 을(를) <span class="pill-list-dd">문제 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">나만의 블록</span> 을(를) <span class="pill-list-dd">정답 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">6주차: 여러 데이터를 하나로 묶는 것은?</span> 을(를) <span class="pill-list-dd">문제 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">리스트</span> 을(를) <span class="pill-list-dd">정답 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">7주차: 리스트를 크기순으로 나열하는 것은?</span> 을(를) <span class="pill-list-dd">문제 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">정렬</span> 을(를) <span class="pill-list-dd">정답 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">8주차: 글자를 밀어서 암호를 만드는 방법은?</span> 을(를) <span class="pill-list-dd">문제 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">시저 암호</span> 을(를) <span class="pill-list-dd">정답 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">9주차: 컴퓨터가 사람 대신 일하는 것은?</span> 을(를) <span class="pill-list-dd">문제 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">자동화</span> 을(를) <span class="pill-list-dd">정답 ▼</span> 에 추가하기</span></div><div><span class="b-var"><span class="pill-var">점수 ▼</span> 을(를) <span class="pill-str">0</span> 로 정하기</span></div><div><span class="b-var"><span class="pill-var">번호 ▼</span> 을(를) <span class="pill-str">1</span> 로 정하기</span></div><div><span class="b-say"><span class="pill-str">뚜이의 기억 점검! 9문제를 맞혀 주세요!</span> 말하기</span></div><div><span class="b-say"><span class="pill-str">========================</span> 말하기</span></div><div class="c-block c-block-loop"><div class="c-head"><span class="b-loop"><span class="pill-str">9</span> 번 반복하기</span></div><div class="c-body"><div class="indent"><span class="b-ask"><span class="pill-var"><span class="pill-expr"><span class="pill-var">문제</span> 리스트의 <span class="pill-var">번호</span> 번째 항목</span> ▼</span> 라고 묻고 기다리기</span></div><div class="indent"><div class="c-block"><div class="c-head"><span class="b-if">만약 <span class="pill-builtin">대답</span> 이(가) <span class="pill-list-dd">정답 ▼ 리스트의 <span class="pill-var">번호</span> 번째 항목</span> 을(를) 포함하는가? (이)라면</span></div><div class="c-body"><div class="indent2"><span class="b-say"><span class="pill-str">[O] 기억 복구!</span> 말하기</span></div><div class="indent2"><span class="b-var"><span class="pill-var">점수 ▼</span> 을(를) <span class="pill-str">1</span> 만큼 바꾸기</span></div></div><div class="c-mid"><span class="b-if">아니면</span></div><div class="c-body"><div class="indent2"><span class="b-say"><span class="pill-str">정답은 '</span><span class="pill-list-dd">정답 ▼ 리스트의 <span class="pill-var">번호</span> 번째 항목</span><span class="pill-str">'였어!</span> 말하기</span></div></div><div class="c-foot"></div></div></div><div class="indent"><span class="b-var"><span class="pill-var">번호 ▼</span> 을(를) <span class="pill-str">1</span> 만큼 바꾸기</span></div></div><div class="c-foot"></div></div><div><span class="b-say"><span class="pill-str">========================</span> 말하기</span></div><div><span class="b-say"><span class="pill-str">기억 복구율: 9개 중 </span><span class="pill-var">점수</span><span class="pill-str">개 복구!</span> 말하기</span></div><div class="c-block"><div class="c-head"><span class="b-if">만약 <span class="pill-cond"><span class="pill-var">점수</span> &gt; <span class="pill-str">6</span></span> (이)라면</span></div><div class="c-body"><div class="indent"><span class="b-say"><span class="pill-str">뚜이의 기억이 또렷해지고 있어요!</span> 말하기</span></div></div><div class="c-mid"><span class="b-if">아니면</span></div><div class="c-body"><div class="indent"><span class="b-say"><span class="pill-str">한 번 더 도전해 볼까요?</span> 말하기</span></div></div><div class="c-foot"></div></div></div>
-<div class="result-box"><span class="g">뚜이의 기억 점검! 9문제를 맞혀 주세요!</span>
-<span class="w">========================</span>
-<span class="w">1주차: 글자를 화면에 보여주는 블록은? → 말하기</span>
-<span class="g">[O] 기억 복구!</span>
-<span class="w">2주차: 조건에 따라 다르게 행동하는 블록은? → 만약</span>
-<span class="g">[O] 기억 복구!</span>
-<span class="d">...</span>
-<span class="w">========================</span>
-<span class="y">기억 복구율: 9개 중 9개 복구!</span>
-<span class="g">뚜이의 기억이 또렷해지고 있어요!</span></div>
-<div class="story">
-<p>아이들이 하나씩 맞출 때마다 뚜이의 눈이 밝아졌어요.</p>
-<div class="dialogue">
-<p>"말하기... 맞아, 내가 처음으로 말할 수 있었던 날."<br>
-    "만약... 뜨거운 보온병을 만진 날."<br>
-    "반복... 반성문 100번 쓰던 날."<br>
-    "난수... 가위바위보에서 친구한테 진 날."</p>
-<p>"너희와 보낸 시간이... 전부 기억나."</p>
-</div>
-</div>
-</div>
+
+    <div class="energy-bar">
+      <div class="energy-bar-title">기억 장치 복구 중...</div>
+      <div class="energy-track"><div class="energy-fill" style="width:99%;"></div></div>
+      <div class="energy-pct">99%</div>
+    </div>
+
+    <p>에너지 게이지가 마지막으로 차올랐어요. 91%... 95%... 97%... 99%...</p>
+
+    <p>뚜이의 눈이 크게 떠졌어요. 머릿속이 환해지는 느낌이었어요. 흐릿하던 것들이
+    선명해지기 시작했어요. 고향의 하늘, 함께 놀던 친구들, 우주선을 타고 떠나던
+    날. 그리고—</p>
+
+    <div class="dialogue">
+      <p>"잠깐."</p>
+    </div>
+
+    <p>뚜이가 두 손으로 머리를 잡았어요. 눈이 크게, 크게 떠졌어요.</p>
+
+    <div class="dialogue">
+      <p>"지니우스가... 아니었어."</p>
+      <p>"응?"</p>
+    </div>
+
+    <p>뚜이가 천천히 고개를 들었어요. 눈에 눈물이 그렁그렁했어요. 하지만 입가에는
+    미소가 번지고 있었어요.</p>
+
+    <div class="dialogue">
+      <p>"지니... 어스."</p>
+      <p>"...지니어스?"</p>
+      <p>"응. <strong>Genius</strong>. 그게 내 별의 진짜 이름이야."</p>
+    </div>
+
+    <p>한 아이가 눈을 크게 떴어요.</p>
+
+    <div class="dialogue">
+      <p>"지니어스... 그거 영어로..."</p>
+      <p>"<strong>천재</strong>라는 뜻!"</p>
+    </div>
+
+    <p>뚜이가 고개를 끄덕였어요.</p>
+
+    <div class="dialogue">
+      <p>"10주 동안 나는 '지니우스'라고 잘못 기억하고 있었어.<br>
+      기억이 흐릿해서. -우스 하니까 행성 이름 같잖아. 비너스, 우라누스처럼.<br>
+      그래서 나도, 너희도, 아무도 이상하다고 생각하지 않았어."</p>
+    </div>
+
+    <p>뚜이가 아이들을 천천히 둘러보았어요. 한 명 한 명의 눈을 바라보았어요.</p>
+
+    <div class="dialogue">
+      <p>"그리고 그건 별 이름만이 아니야.<br>
+      10주 전, 너희는 '말하기' 블록 하나도 몰랐어.<br>
+      그런데 지금은 게임을 만들고, 긴 글에서 원하는 글자를 찾아 바꾸고,<br>
+      컴퓨터를 혼자 움직이게 하고, 친구와 프로그램을 잇지.<br>
+      처음부터 끝까지, 너희 힘으로."</p>
+    </div>
+
+    <p>뚜이가 미소 지었어요.</p>
+
+    <div class="dialogue">
+      <p>"<strong>지니어스. 천재.</strong><br>
+      그건 태어날 때부터 뭘 잘하는 사람이 아니야.<br>
+      포기하지 않고 하나씩 배워서, 결국 해내는 사람.</p>
+      <p><strong>너희가 바로 지니어스야.</strong>"</p>
+    </div>
+
+    <p>교실이 한동안 고요했어요. 그리고 누군가가 코를 훌쩍였어요.</p>
+
+    <div class="energy-bar">
+      <div class="energy-bar-title">기억 장치 복구 완료 — 전 시스템 복구 완료!</div>
+      <div class="energy-track"><div class="energy-fill" style="width:100%;"></div></div>
+      <div class="energy-pct">100%</div>
+    </div>
+
+    </div>
 </div>
 <div class="page w10" id="w10-3">
 <span class="week-label">Week 10</span>
-<h1>3장. 발사 카운트다운 시스템</h1>
+<h1>3장. 발사</h1>
 <div class="story">
-<div class="dialogue"><p>"진짜 우주선 발사처럼! 10초 카운트다운에<br>각 시스템이 하나씩 점검되는 발사 시퀀스를 만들자!"</p></div><div class="dialogue">
-<p>"기억은 돌아왔어! 이제 발사 준비를 해야 해.<br>
-    카운트다운 시스템을 만들어 줄래?<br>
-    진짜 우주선 발사처럼!"</p>
-</div></div>
-<div class="activity" id="w10-3-a1"><div class="activity-title">발사 카운트다운 시스템<br><span class="tg-link">📎 <a href="https://genius.tooee.org/week10-2.tg">week10-2.tg</a></span></div>
-<div class="warning">⚠ [시스템] 리스트, [번호], [초], [채움], [빈칸], [퍼센트] 변수를 먼저 만들어 두세요.</div>
-<div class="block-code"><div><span class="b-flag"><span style="color:#4CBF56;font-size:1.1em;">⚑</span> 클릭했을 때</span></div><div><span class="b-say"><span class="pill-str">=== 뚜이 우주선 발사 시퀀스 ===</span> 말하기</span></div><div><span class="b-loop"><span class="pill-str">1</span> 초 기다리기</span></div><div><span class="b-say"><span class="pill-str">시스템 점검 시작...</span> 말하기</span></div><div><span class="b-loop"><span class="pill-str">1</span> 초 기다리기</span></div><div><span class="b-list"><span class="pill-list-dd">시스템 ▼ 전체</span> 삭제</span></div><div><span class="b-list"><span class="pill-str">통신 장치</span> 을(를) <span class="pill-list-dd">시스템 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">판단 장치</span> 을(를) <span class="pill-list-dd">시스템 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">반복 엔진</span> 을(를) <span class="pill-list-dd">시스템 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">오락 장치</span> 을(를) <span class="pill-list-dd">시스템 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">도구 제작기</span> 을(를) <span class="pill-list-dd">시스템 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">화물 관리</span> 을(를) <span class="pill-list-dd">시스템 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">항법 DB</span> 을(를) <span class="pill-list-dd">시스템 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">암호 해독기</span> 을(를) <span class="pill-list-dd">시스템 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">자동 조종</span> 을(를) <span class="pill-list-dd">시스템 ▼</span> 에 추가하기</span></div><div><span class="b-list"><span class="pill-str">기억 장치</span> 을(를) <span class="pill-list-dd">시스템 ▼</span> 에 추가하기</span></div><div><span class="b-var"><span class="pill-var">번호 ▼</span> 을(를) <span class="pill-str">1</span> 로 정하기</span></div><div class="c-block c-block-loop"><div class="c-head"><span class="b-loop"><span class="pill-str">10</span> 번 반복하기</span></div><div class="c-body"><div class="indent"><span class="b-say"><span class="pill-list-dd">시스템 ▼ 리스트의 <span class="pill-var">번호</span> 번째 항목</span><span class="pill-str"> ......... OK!</span> 말하기</span></div><div class="indent"><span class="b-loop"><span class="pill-str">0.3</span> 초 기다리기</span></div><div class="indent"><span class="b-var"><span class="pill-var">번호 ▼</span> 을(를) <span class="pill-str">1</span> 만큼 바꾸기</span></div></div><div class="c-foot"></div></div><div><span class="b-say"><span class="pill-str">전 시스템 정상!</span> 말하기</span></div><div><span class="b-loop"><span class="pill-str">1</span> 초 기다리기</span></div><div><span class="b-say"><span class="pill-str">========================</span> 말하기</span></div><div><span class="b-say"><span class="pill-str">카운트다운 시작!</span> 말하기</span></div><div><span class="b-loop"><span class="pill-str">1</span> 초 기다리기</span></div><div><span class="b-var"><span class="pill-var">초 ▼</span> 을(를) <span class="pill-str">10</span> 로 정하기</span></div><div class="c-block c-block-loop"><div class="c-head"><span class="b-loop"><span class="pill-str">10</span> 번 반복하기</span></div><div class="c-body"><div class="indent"><span class="b-var"><span class="pill-var">채움 ▼</span> 을(를) <span class="pill-str"></span> 로 정하기</span></div><div class="indent"><span class="b-var"><span class="pill-var">빈칸 ▼</span> 을(를) <span class="pill-str"></span> 로 정하기</span></div><div class="indent"><span class="b-var"><span class="pill-var">퍼센트 ▼</span> 을(를) <span class="pill-expr"><span class="pill-expr"><span class="pill-str">10</span> - <span class="pill-var">초</span></span> × <span class="pill-str">10</span></span> 로 정하기</span></div><div class="indent"><span class="b-loop"><span class="pill-expr"><span class="pill-str">10</span> - <span class="pill-var">초</span></span> 번 반복하기</span></div><div class="indent2"><span class="b-var"><span class="pill-var">채움 ▼</span> 을(를) <span class="pill-expr"><span class="pill-var">채움</span><span class="pill-str">█</span></span> 로 정하기</span></div><div class="indent"><span class="b-loop"><span class="pill-var">초</span> 번 반복하기</span></div><div class="indent2"><span class="b-var"><span class="pill-var">빈칸 ▼</span> 을(를) <span class="pill-expr"><span class="pill-var">빈칸</span><span class="pill-str">░</span></span> 로 정하기</span></div><div class="indent"><div class="c-block"><div class="c-head"><span class="b-if">만약 <span class="pill-cond"><span class="pill-var">초</span> &lt; <span class="pill-str">4</span></span> (이)라면</span></div><div class="c-body"><div class="indent2"><span class="b-say"><span class="pill-builtin">빨간색 ▼</span> 으로 <span class="pill-var">초</span><span class="pill-str">! </span><span class="pill-var">채움</span><span class="pill-var">빈칸</span><span class="pill-str"> </span><span class="pill-var">퍼센트</span><span class="pill-str">%</span> 말하기</span></div></div><div class="c-mid"><span class="b-if">아니면</span></div><div class="c-body"><div class="indent2"><span class="b-say"><span class="pill-var">초</span><span class="pill-str"> </span><span class="pill-var">채움</span><span class="pill-var">빈칸</span><span class="pill-str"> </span><span class="pill-var">퍼센트</span><span class="pill-str">%</span> 말하기</span></div></div><div class="c-foot"></div></div></div><div class="indent"><span class="b-var"><span class="pill-var">초 ▼</span> 을(를) <span class="pill-str">-1</span> 만큼 바꾸기</span></div><div class="indent"><span class="b-loop"><span class="pill-str">1</span> 초 기다리기</span></div></div><div class="c-foot"></div></div><div><span class="b-say"><span class="pill-str">========================</span> 말하기</span></div><div><span class="b-say"><span class="pill-builtin">빨간색 ▼</span> 으로 <span class="pill-str">[로켓] 발사!!!</span> 말하기</span></div></div>
-<div class="result-box"><span class="g">=== 뚜이 우주선 발사 시퀀스 ===</span>
-<span class="w">시스템 점검 시작...</span>
-<span class="g">통신 장치 ......... OK!</span>
-<span class="g">판단 장치 ......... OK!</span>
-<span class="d">...</span>
-<span class="g">기억 장치 ......... OK!</span>
-<span class="g">전 시스템 정상!</span>
-<span class="w">========================</span>
-<span class="w">카운트다운 시작!</span>
-<span class="w">10  ░░░░░░░░░░ 0%</span>
-<span class="w">9   █░░░░░░░░░ 10%</span>
-<span class="d">...</span>
-<span class="r">3!  ███████░░░ 70%</span>
-<span class="r">2!  ████████░░ 80%</span>
-<span class="r">1!  █████████░ 90%</span>
-<span class="w">========================</span>
-<span class="r" style="font-size:28px;font-weight:700;">[로켓] 발사!!!</span></div>
-<div class="story"><p>"우와! 진짜 우주선 발사 같아!<br>시스템 점검에 10주간 고친 것들이 다 나와!"</p></div>
-</div>
-</div>
-<div class="page w10" id="w10-4">
-<span class="week-label">Week 10</span>
-<h1>4장. 종합 프로젝트</h1>
-<div class="story"><div class="dialogue">
-<p>"발사 준비가 끝나기 전에, 마지막으로 하나만 더 부탁할게.<br>
-    너희가 직접 만들고 싶은 프로그램을 하나 만들어 줘.<br>
-    아무거나 좋아. 게임이든, 도구든, 장난이든.<br>
-    10주 동안 배운 걸 너희 마음대로 합쳐서!"</p>
-</div></div>
-<div class="challenge"><div class="challenge-title">자유 프로젝트 아이디어</div>
-<p><strong>1. "뚜이 기억력 게임"</strong> — 리스트에 단어 5개 → 3초간 보여주기 → 맞히기</p>
-<p><strong>2. "우주 여행 시뮬레이터"</strong> — 행성 3개 중 선택 → 미니 퀴즈 → 점수에 따라 다른 엔딩</p>
-<p><strong>3. "자동 일기 작성 도우미"</strong> — 날짜/날씨/기분/한 일 입력 → 자동 일기 형식 출력</p>
-<p><strong>4. "☁️ 반 친구 추천 시스템"</strong> — 좋아하는 것 입력 → ☁️에 저장 → 비슷한 친구 찾기</p>
-<p><strong>5. "나만의 게임 센터"</strong> — 숫자 맞히기 + 퀴즈 + 가위바위보를 합쳐서!</p>
-</div>
-<div class="tip">💡 <strong>프로젝트 순서</strong><br>
-1. 기획 (5분): 뭘 만들 건지, 어떤 블록이 필요한지 적기<br>
-2. 제작 (30분): 만들면서 테스트<br>
-3. 테스트 (10분): 친구에게 써보게 하기<br>
-4. 발표 (각 2분): 다른 친구들 앞에서 시연!</div>
-<div class="story">
-<p>아이들이 저마다 프로젝트를 만들기 시작했어요.</p>
-<p>어떤 아이는 행성 탐험 게임을, 어떤 아이는 자동 시간표 + 알림 시스템을,<br>
-    어떤 아이는 뚜이와의 추억을 퀴즈로 만들었어요.</p>
-<p>뚜이가 모든 발표를 지켜보았어요.<br>
-    키보드를 꼭 안은 채, 웃으면서, 때때로 눈물을 닦으면서.</p>
-</div>
-</div>
-<div class="page w10" id="w10-5">
-<span class="week-label">Week 10</span>
-<h1>5장. 뚜이에게 보내는 편지</h1>
-<div class="story">
-<div class="dialogue">
-<p>"나 곧 떠나야 해. 그 전에... 너희한테 부탁이 하나 있어."</p>
-<p>뚜이가 빈 화면을 열었어요.</p>
-<p>"여기에, 너희가 하고 싶은 말을 한 마디씩 써줘.<br>
-      ☁️ 클라우드로 보내면, 이 화면에 모일 거야.<br>
-      내가 우주에서도 볼 수 있도록."</p>
-</div>
-</div>
-<div class="activity" id="w10-5-a1"><div class="activity-title">☁️ 메시지 보드<br><span class="tg-link">📎 <a href="https://genius.tooee.org/week10-3.tg">week10-3.tg</a></span></div>
-<div class="warning">⚠ [☁️ 편지] 클라우드 변수를 먼저 만들어 두세요.</div>
-<p><strong>[보내는 쪽 — 모든 학생]</strong></p>
-<div class="block-code"><div><span class="b-flag"><span style="color:#4CBF56;font-size:1.1em;">⚑</span> 클릭했을 때</span></div><div><span class="b-ask"><span class="pill-str">뚜이에게 한 마디:</span> 라고 묻고 기다리기</span></div><div><span class="b-var"><span class="pill-var">☁️ 편지 ▼</span> 을(를) <span class="pill-builtin">대답</span> 로 정하기</span></div><div><span class="b-say"><span class="pill-var">☁️ 전송 완료!</span> 말하기</span></div></div>
-<p><strong>[받는 쪽 — 교사 화면]</strong></p>
-<div class="block-code"><div><span class="b-flag" style="background:#FF8C1A">☁️ 편지 ▼ 가 바뀌었을 때</span></div><div><span class="b-say"><span class="pill-str">[편지] </span><span class="pill-var">☁️ 편지</span> 말하기</span></div></div>
-<div class="result-box"><span class="g">[편지] 뚜이야 고마워!</span>
-<span class="g">[편지] 코딩 재밌었어!</span>
-<span class="g">[편지] 다음에 또 와!</span>
-<span class="g">[편지] 지니우스 별에서도 건강해!</span>
-<span class="g">[편지] 내가 만든 게임 기억해줘!</span>
-<span class="g">[편지] 우리 반 최고!</span>
-<span class="g">[편지] 뚜이 사랑해!</span></div>
-<div class="story">
-<p>교실이 조용해졌어요. 아이들이 한 명씩 메시지를 보내고,<br>
-  화면에 편지가 하나씩 쌓이는 걸 보았어요.</p>
-<div class="dialogue">
-<p>"고마워."<br>
-    "정말... 정말 고마워."</p>
-</div>
-</div>
-</div>
-</div>
-<div class="page w10" id="w10-6">
-<span class="week-label">Week 10</span>
-<h1>6장. 기억이 돌아오다</h1>
-<div class="story">
-<p>에너지 게이지가 움직이기 시작했어요.</p>
-<p style="text-align:center;font-size:24px;color:var(--text-light);">91%... 92%... 95%... 97%... 99%...</p>
-<p>뚜이의 눈이 크게 떠졌어요. 머릿속이 환해지는 느낌이었어요.<br>
-    흐릿하던 것들이 선명해지기 시작했어요.</p>
-<p>고향의 하늘. 함께 놀던 친구들. 우주선을 타고 떠나던 날. 그리고—</p>
-<div class="dialogue">
-<p>"잠깐."</p>
-<p>뚜이가 두 손으로 머리를 잡았어요. 눈이 크게 크게 떠졌어요.</p>
-<p>"지니우스가... 아니었어."</p>
-<p>"응?"</p>
-</div>
-<p>뚜이가 천천히 고개를 들었어요.<br>
-    눈에 눈물이 그렁그렁했어요. 하지만 입가에는 미소가 번지고 있었어요.</p>
-<div class="dialogue">
-<p>"지니... 어스."</p>
-<p>"...지니어스?"</p>
-<p>"응. <strong>Genius.</strong> 그게 내 별의 진짜 이름이야."</p>
-</div>
-<p>한 아이가 눈을 크게 떴어요.</p>
-<div class="dialogue">
-<p>"지니어스... 그거 영어로..."</p>
-<p>"<strong>천재</strong>라는 뜻!"</p>
-</div>
-<p>뚜이가 고개를 끄덕였어요.</p>
-<div class="dialogue">
-<p>"10주 동안 나는 '지니우스'라고 잘못 기억하고 있었어.<br>
-      기억이 흐릿해서. -우스 하니까 행성 이름 같잖아. 비너스, 우라누스처럼.<br>
-      그래서 나도, 너희도, 아무도 이상하다고 생각 안 했어."</p>
-</div>
-<p>뚜이가 아이들을 천천히 둘러보았어요. 한 명 한 명의 눈을 바라보았어요.</p>
-<div class="dialogue">
-<p>"그리고 그건 별 이름만이 아니야."</p>
-<p>"10주 전, 너희는 '말하기' 블록 하나도 몰랐어.<br>
-      그런데 지금은 게임을 만들고, 암호를 풀고,<br>
-      컴퓨터를 혼자 움직이게 하고, 친구와 프로그램을 연결해.<br>
-      처음부터 끝까지, 너희 힘으로."</p>
-</div>
-<p>뚜이가 미소 지었어요.</p>
-<div class="dialogue">
-<p>"<strong>지니어스. 천재.</strong><br>
-      그건 태어날 때부터 뭘 잘하는 사람이 아니야.<br>
-      포기하지 않고 하나씩 배워서, 결국 해내는 사람.<br><br>
-<strong>너희가 바로 지니어스야.</strong>"</p>
-</div>
-<p>교실이 한동안 고요했어요. 그리고 누군가가 코를 훌쩍였어요.</p>
-</div>
-<div class="energy-bar">
-<div class="energy-bar-title">기억 장치 복구 완료! — 전 시스템 복구 완료!</div>
-<div class="energy-track"><div class="energy-fill" style="width:100%;background:linear-gradient(90deg,#f59e0b,#ef4444,#ec4899);"></div></div>
-<div class="energy-pct" style="font-size:28px;">100%</div>
-</div>
-<h2>7장. 발사</h2>
-<div class="story">
-<p>뚜이가 자리에서 일어났어요. 키보드를 양 손으로 꼭 안았어요.</p>
-<div class="dialogue">
-<p>"이제... 가야 해."</p>
-<p>"정말 가는 거야?"</p>
-<p>"응."</p>
-<p>"다시 올 수 있어?"</p>
-<p>"...모르겠어. 우주는 넓으니까."</p>
-</div>
-<p>아이들의 눈이 붉어졌어요.</p>
-<div class="dialogue">
-<p>"하지만 말이야." 뚜이가 키보드를 툭 쳤어요.<br>
-      "내가 떠나도 코딩은 남아. 블록은 여전히 너희를 기다리고 있어.<br>
-      그리고..."</p>
-<p>뚜이가 아이들의 손을 가리켰어요.</p>
-<p>"<strong>키보드는 항상 너희 옆에 있잖아.</strong>"</p>
-</div>
-<p>뚜이가 하이파이브를 했어요. 한 명 한 명 전부.<br>
-    작은 손바닥이 아이들의 손바닥에 닿을 때마다 뚜이가 키보드를 꼭 안았어요.</p>
-<p>뚜이가 우주선 위로 올라갔어요. 키보드를 꼭 안은 채.</p>
-<div class="dialogue">
-<p>"안녕." 뚜이가 웃었어요. "아니, '안녕'이 아니지."</p>
-<p>뚜이가 손을 흔들었어요.</p>
-<p>"<strong>고마워. 나의 지니어스들.</strong>"</p>
-</div>
-<p>우주선이 빛나기 시작했어요.<br>
-<strong>부르르, 부르르, 부르르르르———</strong></p>
-<p>하늘 위로 작은 빛이 올라갔어요.<br>
-    점점 작아지다가, 별이 되었어요.</p>
-<p>아이들이 하늘을 올려다보았어요.<br>
-    반짝이는 별이 하나 더 생긴 것 같았어요.</p>
-<p style="color:var(--text-light);">저녁 바람이 놀이터를 스쳐갔어요.<br>
-    시소 밑에는, 아무것도 없었어요.<br><br>
-    다만 모래 위에,<br>
-<strong>키보드 자국 하나가 남아 있었어요.</strong></p>
-</div>
-<h2>에필로그</h2>
-<div class="story">
-<p>다음 날 화요일. 놀이터에 아이들이 다시 모였어요.<br>
-    시소 밑은 텅 비어 있었어요.</p>
-<p>한 아이가 가방에서 노트북을 꺼냈어요.</p>
-<div class="dialogue">
-<p>"...뚜이는 없지만." 키보드 위에 손을 올렸어요. "코딩은 할 수 있잖아."</p>
-<p>"뭐 만들 거야?"</p>
-<p>"음... 뚜이 게임? 뚜이를 찾아서 우주를 여행하는 거."</p>
-<p>"좋다! 나도 같이 만들자!"</p>
-</div>
-<p>아이들이 하나둘 모여들었어요.<br>
-    놀이터 벤치에서, 키보드를 두드리며, 깔깔 웃으며.</p>
-<p style="text-align:center;color:var(--text-light);font-style:italic;margin-top:24px;">
-    하늘 위 어딘가에서, 작은 별이 반짝였어요.</p>
-</div>
+
+    <p>뚜이가 자리에서 일어났어요. 키보드를 양손으로 꼭 안았어요.</p>
+
+    <div class="dialogue">
+      <p>"이제... 가야 해."</p>
+      <p>"정말 가는 거야?"</p>
+      <p>"응."</p>
+      <p>"다시 올 수 있어?"</p>
+      <p>"...모르겠어. 우주는 넓으니까."</p>
+    </div>
+
+    <p>아이들의 눈이 붉어졌어요.</p>
+
+    <div class="dialogue">
+      <p>"하지만 말이야." 뚜이가 키보드를 툭 쳤어요.<br>
+      "내가 떠나도 코딩은 남아. 블록은 여전히 너희를 기다리고 있어. 그리고..."</p>
+    </div>
+
+    <p>뚜이가 아이들의 손을 가리켰어요.</p>
+
+    <div class="dialogue">
+      <p>"<strong>키보드는 항상 너희 옆에 있잖아.</strong>"</p>
+    </div>
+
+    <p>뚜이가 하이파이브를 했어요. 한 명 한 명, 전부. 작은 손바닥이 아이들의
+    손바닥에 닿을 때마다 뚜이는 키보드를 꼭 안았어요.</p>
+
+    <p>뚜이가 우주선 위로 올라갔어요. 키보드를 꼭 안은 채.</p>
+
+    <div class="dialogue">
+      <p>"안녕." 뚜이가 웃었어요. "아니, '안녕'이 아니지."</p>
+    </div>
+
+    <p>뚜이가 손을 흔들었어요.</p>
+
+    <div class="dialogue">
+      <p>"<strong>고마워. 나의 지니어스들.</strong>"</p>
+    </div>
+
+    <p>우주선이 빛나기 시작했어요.<br>
+    <strong>부르르, 부르르, 부르르르르———</strong></p>
+
+    <p>하늘 위로 작은 빛이 올라갔어요. 점점 작아지다가, 별이 되었어요.</p>
+
+    <p>아이들이 하늘을 올려다보았어요. 반짝이는 별이 하나 더 생긴 것 같았어요.</p>
+
+    <p style="color:var(--text-light);">저녁 바람이 놀이터를 스쳐갔어요. 시소
+    밑에는 아무것도 없었어요. 다만 모래 위에,<br>
+    <strong>키보드 자국 하나가 남아 있었어요.</strong></p>
+
+    <div class="scene-break">· · ·</div>
+
+    <p>다음 날 화요일. 놀이터에 아이들이 다시 모였어요. 시소 밑은 텅 비어
+    있었어요.</p>
+
+    <p>한 아이가 가방에서 노트북을 꺼냈어요.</p>
+
+    <div class="dialogue">
+      <p>"...뚜이는 없지만." 키보드 위에 손을 올렸어요. "코딩은 할 수 있잖아."</p>
+      <p>"뭐 만들 거야?"</p>
+      <p>"음... 뚜이 게임? 뚜이를 찾아서 우주를 여행하는 거."</p>
+      <p>"좋다! 나도 같이 만들자!"</p>
+    </div>
+
+    <p>아이들이 하나둘 모여들었어요. 놀이터 벤치에서, 키보드를 두드리며, 깔깔
+    웃으며.</p>
+
+    <p class="closing">하늘 위 어딘가에서, 작은 별이 반짝였어요.</p>
+
+  </div>
 <div class="summary">
-<div class="summary-title">🎓 10주 마스터 정리 — 너희가 고친 모든 시스템</div>
-<div class="summary-row"><span class="summary-code">Week 1 — 통신 장치</span><span class="summary-desc">말하기, 변수 — 컴퓨터가 글자를 보여주고 기억하기</span></div>
-<div class="summary-row"><span class="summary-code">Week 2 — 판단 장치</span><span class="summary-desc">만약 ~ 아니면 — 상황에 따라 다르게 행동하기</span></div>
-<div class="summary-row"><span class="summary-code">Week 3 — 반복 엔진</span><span class="summary-desc">반복하기 — 같은 일을 여러 번 자동으로</span></div>
-<div class="summary-row"><span class="summary-code">Week 4 — 오락 장치</span><span class="summary-desc">난수 — 예측할 수 없는 숫자로 게임 만들기</span></div>
-<div class="summary-row"><span class="summary-code">Week 5 — 도구 제작기</span><span class="summary-desc">나만의 블록 — 코드 묶음에 이름 붙이기</span></div>
-<div class="summary-row"><span class="summary-code">Week 6 — 화물 관리</span><span class="summary-desc">리스트 — 여러 데이터를 하나로 묶어 다루기</span></div>
-<div class="summary-row"><span class="summary-code">Week 7 — 항법 DB</span><span class="summary-desc">정렬 — 크기·이름순으로 자동 줄세우기</span></div>
-<div class="summary-row"><span class="summary-code">Week 8 — 암호 해독기</span><span class="summary-desc">시저 암호 — 글자를 밀어 비밀 만들기 / 텍스트 처리</span></div>
-<div class="summary-row"><span class="summary-code">Week 9 — 자동 조종</span><span class="summary-desc">마우스·키보드·색깔·클립보드 — 컴퓨터가 사람 대신 일하기</span></div>
-<div class="summary-row"><span class="summary-code">Week 10 — 기억 장치</span><span class="summary-desc">종합 — 10주 모든 시스템을 하나로 묶어 발사!</span></div>
+    <div class="summary-title">🎓 10주 마스터 정리 — 너희가 배운 모든 것</div>
+    <div class="summary-row"><span class="summary-code">Week 1 · 뚜이를 만나다</span><span class="summary-desc">말하기, 묻고 기다리기, 변수 — 글자를 보여주고 답을 기억하기</span></div>
+    <div class="summary-row"><span class="summary-code">Week 2 · 뚜이의 선택</span><span class="summary-desc">만약 ~ 아니면 — 조건에 따라 다르게 행동하기</span></div>
+    <div class="summary-row"><span class="summary-code">Week 3 · 반복의 힘</span><span class="summary-desc">반복하기 — 같은 일을 정한 횟수만큼, 또는 멈출 때까지</span></div>
+    <div class="summary-row"><span class="summary-code">Week 4 · 게임의 세계</span><span class="summary-desc">난수와 클라우드 변수 — 무작위 숫자, 그리고 친구와 실시간 공유</span></div>
+    <div class="summary-row"><span class="summary-code">Week 5 · 나만의 도구</span><span class="summary-desc">도구와 매개변수 — 코드 묶음에 이름 붙여 다시 쓰기</span></div>
+    <div class="summary-row"><span class="summary-code">Week 6 · 우주 배낭</span><span class="summary-desc">리스트 — 여러 데이터를 하나로 묶어 넣고 꺼내기</span></div>
+    <div class="summary-row"><span class="summary-code">Week 7 · 항법 데이터베이스</span><span class="summary-desc">정렬, 리스트 저장·불러오기 — 줄 세우고 파일로 남기기</span></div>
+    <div class="summary-row"><span class="summary-code">Week 8 · 고향에서 온 메시지</span><span class="summary-desc">글자 다루기 — N번째 글자, 길이, 자르기, 찾고 바꾸기</span></div>
+    <div class="summary-row"><span class="summary-code">Week 9 · 자동 조종</span><span class="summary-desc">마우스·키보드·색깔·클립보드 — 컴퓨터가 사람 대신 일하기</span></div>
+    <div class="summary-row"><span class="summary-code">Week 10 · 발사!</span><span class="summary-desc">10주 동안 배운 모든 것으로 만든, 마지막 이야기</span></div>
+  </div>
+
+  <div class="tip">💡 <strong>뚜이의 마지막 조언</strong><br>
+  "어떤 걸 만들든, 중요한 건 세 가지야.<br>
+  첫째, <strong>진짜 문제를 풀어야 해.</strong> 쓸모 있는 프로그램을 만들어.<br>
+  둘째, <strong>작게 시작해.</strong> 한 번에 완벽하게 만들지 말고, 하나씩 붙여 나가.<br>
+  셋째, <strong>테스트해.</strong> 다른 친구에게 써보게 하고 의견을 들어."</div>
+
+  <div class="finale">
+    <div class="star">🚀⭐</div>
+    <div class="ttl">뚜이 지니어스 — 코딩으로 별까지</div>
+    <div class="done">COMPLETE</div>
+    <div class="bar">████████████████████ 100%</div>
+  </div>
 </div>
 
-<div class="tip">💡 <strong>뚜이의 마지막 조언</strong><br>
-"어떤 걸 만들든, 중요한 건 세 가지야.<br>
-첫째, <strong>진짜 문제를 풀어야 해.</strong> 쓸모있는 프로그램을 만들어.<br>
-둘째, <strong>작게 시작해.</strong> 한 번에 완벽하게 만들지 말고, 하나씩 붙여나가.<br>
-셋째, <strong>테스트해.</strong> 다른 친구한테 써보게 하고 피드백을 받아."</div>
-<div style="background:linear-gradient(135deg,#0f1128,#1a1640);border-radius:12px;padding:40px;margin:40px 0;text-align:center;color:#fff;">
-<div style="font-size:48px;margin-bottom:16px;">🚀⭐</div>
-<div style="font-family:var(--serif);font-size:24px;font-weight:700;">뚜이 지니어스 — 코딩으로 별까지</div>
-<div style="margin-top:12px;color:var(--accent2);font-size:24px;">COMPLETE</div>
-<div style="margin-top:8px;font-family:var(--mono);font-size:24px;color:rgba(255,255,255,0.7);">████████████████████  100%</div>
+<!-- ===== 보너스 1 — 세 친구에게 묻다 (w11-1 ~ w11-5) ===== -->
+<div class="page w11" id="w11-1">
+<span class="week-label">보너스 1</span>
+<h1>세 친구에게 묻다</h1>
+<div class="story">
+<p>뚜이와 함께한 코딩 여행이 끝난 뒤에도, 아이들은 멈추지 않았어요.<br>
+어느 날 숙제를 하다가, 한 아이가 노트북을 펼쳤어요. 화면에는 인공지능 도우미가 셋 떠 있었어요 — ChatGPT, Claude, Gemini.</p>
+<div class="dialogue"><p>"모르는 건 AI한테 물어보면 되잖아."<br>
+"그런데 AI마다 답이 조금씩 다르더라?"<br>
+"그럼 세 군데에 똑같이 물어보고 비교하면 되겠다!"<br>
+"같은 질문을 세 번이나 치는 건 귀찮은데..."<br>
+"그러면 — 컴퓨터가 대신 치게 하면 되잖아!"</p></div>
+<p>9주차에서 배운 자동 조종이 떠올랐어요. 마우스를 움직이고, 글자를 입력하고, 키를 누르는 그 기능. 그걸 쓰면 세 친구에게 한 번에 물어보고, 답을 모아 종합 의견까지 받아 올 수 있어요.</p>
+</div>
+<div class="activity">
+<div class="activity-title">메인 프로그램</div>
+<div class="block-code">
+<div><span class="b-flag"><span style="color:#4CBF56;font-size:1.1em;">⚑</span> 클릭했을 때</span></div>
+<div><span class="b-define">프로그램 준비하기</span></div>
+<div><span class="b-var"><span class="pill-var">대기 시간 ▼</span> 을(를) <span class="pill-str">2</span> 로 정하기</span></div>
+<div><span class="b-ask"><span class="pill-str" style="min-width:48px;">&gt;</span> 라고 묻고 기다리기</span></div>
+<div><span class="b-define">CHROME 실행하기</span></div>
+<div><span class="b-define">인공지능에게 물어보기</span></div>
+<div><span class="b-define">인공지능의 답변 기다리기</span></div>
+<div><span class="b-define"><span class="pill-str">2</span> 번째 인공지능에게 종합 의견 물어보기</span></div>
+</div>
+</div>
+</div>
+
+<div class="page w11" id="w11-2">
+<span class="week-label">보너스 1</span>
+<h1>1장. 프로그램 준비하기</h1>
+<div class="activity">
+<div class="activity-title">프로그램 준비하기</div>
+<div class="block-code">
+<div><span class="b-define-hat"><span class="pill-name">프로그램 준비하기</span> 정의하기</span></div>
+<div><span class="b-list"><span class="pill-str">gemini.google.com</span> 을(를) <span class="pill-list-dd">인공지능 ▼</span> 에 추가하기</span></div>
+<div><span class="b-list"><span class="pill-str">1751</span> 을(를) <span class="pill-list-dd">X좌표 ▼</span> 에 추가하기</span></div>
+<div><span class="b-list"><span class="pill-str">1422</span> 을(를) <span class="pill-list-dd">Y좌표 ▼</span> 에 추가하기</span></div>
+<div><span class="b-list"><span class="pill-str">#ffffff</span> 을(를) <span class="pill-list-dd">색깔 ▼</span> 에 추가하기</span></div>
+<div><span class="b-list"><span class="pill-str">claude.ai</span> 을(를) <span class="pill-list-dd">인공지능 ▼</span> 에 추가하기</span></div>
+<div><span class="b-list"><span class="pill-str">1820</span> 을(를) <span class="pill-list-dd">X좌표 ▼</span> 에 추가하기</span></div>
+<div><span class="b-list"><span class="pill-str">1449</span> 을(를) <span class="pill-list-dd">Y좌표 ▼</span> 에 추가하기</span></div>
+<div><span class="b-list"><span class="pill-str">#b9b9b9</span> 을(를) <span class="pill-list-dd">색깔 ▼</span> 에 추가하기</span></div>
+<div><span class="b-list"><span class="pill-str">chatgpt.com</span> 을(를) <span class="pill-list-dd">인공지능 ▼</span> 에 추가하기</span></div>
+<div><span class="b-list"><span class="pill-str">1992</span> 을(를) <span class="pill-list-dd">X좌표 ▼</span> 에 추가하기</span></div>
+<div><span class="b-list"><span class="pill-str">1448</span> 을(를) <span class="pill-list-dd">Y좌표 ▼</span> 에 추가하기</span></div>
+<div><span class="b-list"><span class="pill-str">#000000</span> 을(를) <span class="pill-list-dd">색깔 ▼</span> 에 추가하기</span></div>
+<div><span class="b-var"><span class="pill-var">누적 AI 답변 ▼</span> 을(를) <span class="pill-str" style="min-width:42px;">&nbsp;</span> 로 정하기</span></div>
+</div>
+</div>
+</div>
+
+<div class="page w11" id="w11-3">
+<span class="week-label">보너스 1</span>
+<h1>2장. 크롬 열고 새 탭 열기</h1>
+<div class="activity">
+<div class="activity-title">CHROME 실행하기</div>
+<div class="block-code">
+<div><span class="b-define-hat"><span class="pill-name">CHROME 실행하기</span> 정의하기</span></div>
+<div><span class="b-say"><span class="pill-str">CHROME 실행 중입니다...</span> 말하기</span></div>
+<div><span class="b-loop"><span class="pill-var">대기 시간</span> 초 기다리기</span></div>
+<div><span class="b-auto"><span class="pill-auto-dd">Win</span> 키 누르기</span></div>
+<div><span class="b-auto"><span class="pill-auto-dd">Win</span> 키 떼기</span></div>
+<div><span class="b-loop"><span class="pill-var">대기 시간</span> 초 기다리기</span></div>
+<div><span class="b-auto"><span class="pill-str">chrome</span> 글자 입력하기</span></div>
+<div><span class="b-auto"><span class="pill-auto-dd">Enter</span> 키 누르기</span></div>
+<div><span class="b-auto"><span class="pill-auto-dd">Enter</span> 키 떼기</span></div>
+<div><span class="b-loop"><span class="pill-var">대기 시간</span> 초 기다리기</span></div>
+<div><span class="b-auto"><span class="pill-auto-dd">Win</span> 키 누르기</span></div>
+<div><span class="b-auto"><span class="pill-auto-dd">↑</span> 키 누르기</span></div>
+<div><span class="b-auto"><span class="pill-auto-dd">↑</span> 키 떼기</span></div>
+<div><span class="b-auto"><span class="pill-auto-dd">Win</span> 키 떼기</span></div>
+</div>
+</div>
+<div class="activity">
+<div class="activity-title">새 탭 열기</div>
+<div class="block-code">
+<div><span class="b-define-hat"><span class="pill-name">새 탭 열기</span> 정의하기</span></div>
+<div><span class="b-loop"><span class="pill-var">대기 시간</span> 초 기다리기</span></div>
+<div><span class="b-auto"><span class="pill-auto-dd">Ctrl</span> 키 누르기</span></div>
+<div><span class="b-auto"><span class="pill-auto-dd">T</span> 키 누르기</span></div>
+<div><span class="b-auto"><span class="pill-auto-dd">T</span> 키 떼기</span></div>
+<div><span class="b-auto"><span class="pill-auto-dd">Ctrl</span> 키 떼기</span></div>
+</div>
+</div>
+<div class="activity">
+<div class="activity-title">다음 탭 이동</div>
+<div class="block-code">
+<div><span class="b-define-hat"><span class="pill-name">다음 탭 이동</span> 정의하기</span></div>
+<div><span class="b-loop"><span class="pill-var">대기 시간</span> 초 기다리기</span></div>
+<div><span class="b-auto"><span class="pill-auto-dd">Ctrl</span> 키 누르기</span></div>
+<div><span class="b-auto"><span class="pill-auto-dd">Tab</span> 키 누르기</span></div>
+<div><span class="b-auto"><span class="pill-auto-dd">Tab</span> 키 떼기</span></div>
+<div><span class="b-auto"><span class="pill-auto-dd">Ctrl</span> 키 떼기</span></div>
+</div>
+</div>
+</div>
+
+<div class="page w11" id="w11-4">
+<span class="week-label">보너스 1</span>
+<h1>3장. 세 AI에게 질문하기</h1>
+<div class="activity">
+<div class="activity-title">인공지능에게 물어보기</div>
+<div class="block-code">
+<div><span class="b-define-hat"><span class="pill-name">인공지능에게 물어보기</span> 정의하기</span></div>
+<div><span class="b-say"><span class="pill-str">인공지능에게 물어보는 중입니다...</span> 말하기</span></div>
+<div><span class="b-var"><span class="pill-var">번호 ▼</span> 을(를) <span class="pill-str">0</span> 로 정하기</span></div>
+<div class="c-block c-block-loop">
+<div class="c-head"><span class="b-loop"><span class="pill-list-dd">인공지능 ▼ 의 길이</span> 번 반복하기</span></div>
+<div class="c-body">
+<div class="indent"><span class="b-var"><span class="pill-var">번호 ▼</span> 을(를) <span class="pill-str">1</span> 만큼 바꾸기</span></div>
+<div class="indent"><span class="b-loop"><span class="pill-var">대기 시간</span> 초 기다리기</span></div>
+<div class="indent"><span class="b-auto"><span class="pill-list-dd">인공지능 ▼ 리스트의 <span class="pill-var">번호</span> 번째 항목</span> 글자 입력하기</span></div>
+<div class="indent"><span class="b-auto"><span class="pill-auto-dd">Enter</span> 키 누르기</span></div>
+<div class="indent"><span class="b-auto"><span class="pill-auto-dd">Enter</span> 키 떼기</span></div>
+<div class="indent"><span class="b-loop"><span class="pill-var">대기 시간</span> 초 기다리기</span></div>
+<div class="indent"><span class="b-auto"><span class="pill-builtin">대답</span> 글자 입력하기</span></div>
+<div class="indent"><span class="b-auto"><span class="pill-auto-dd">Enter</span> 키 누르기</span></div>
+<div class="indent"><span class="b-auto"><span class="pill-auto-dd">Enter</span> 키 떼기</span></div>
+<div class="indent"><span class="b-define">새 탭 열기</span></div>
+</div>
+<div class="c-foot"></div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="page w11" id="w11-5">
+<span class="week-label">보너스 1</span>
+<h1>4장. 답변 받아 종합하기</h1>
+<div class="activity">
+<div class="activity-title">인공지능의 답변 기다리기</div>
+<div class="block-code">
+<div><span class="b-define-hat"><span class="pill-name">인공지능의 답변 기다리기</span> 정의하기</span></div>
+<div><span class="b-say"><span class="pill-str">인공지능의 답변을 기다리고 있습니다...</span> 말하기</span></div>
+<div><span class="b-var"><span class="pill-var">번호 ▼</span> 을(를) <span class="pill-str">0</span> 로 정하기</span></div>
+<div class="c-block c-block-loop">
+<div class="c-head"><span class="b-loop"><span class="pill-list-dd">인공지능 ▼ 의 길이</span> 번 반복하기</span></div>
+<div class="c-body">
+<div class="indent"><span class="b-define">다음 탭 이동</span></div>
+<div class="indent"><span class="b-var"><span class="pill-var">번호 ▼</span> 을(를) <span class="pill-str">1</span> 만큼 바꾸기</span></div>
+<div class="indent"><div class="c-block c-block-loop">
+<div class="c-head"><span class="b-loop">무한 반복하기</span></div>
+<div class="c-body">
+<div class="indent2"><div class="c-block">
+<div class="c-head"><span class="b-if">만약 <span class="pill-cond"><span class="pill-auto">x: <span class="pill-list-dd">X좌표 ▼ 리스트의 <span class="pill-var">번호</span> 번째 항목</span> y: <span class="pill-list-dd">Y좌표 ▼ 리스트의 <span class="pill-var">번호</span> 번째 항목</span> 의 색깔</span> = <span class="pill-list-dd">색깔 ▼ 리스트의 <span class="pill-var">번호</span> 번째 항목</span></span> (이)라면</span></div>
+<div class="c-body">
+<div class="indent2"><span class="b-stop">반복 그만하기</span></div>
+</div>
+<div class="c-foot"></div>
 </div></div>
+</div>
+<div class="c-foot"></div>
+</div></div>
+<div class="indent"><span class="b-auto">x: <span class="pill-str">1212</span> y: <span class="pill-str">735</span> (으)로 마우스 이동하기</span></div>
+<div class="indent"><span class="b-auto"><span class="pill-auto-dd">왼쪽</span> 마우스 버튼 누르기</span></div>
+<div class="indent"><span class="b-auto">마우스 버튼 떼기</span></div>
+<div class="indent"><span class="b-auto"><span class="pill-auto-dd">Ctrl</span> 키 누르기</span></div>
+<div class="indent"><span class="b-auto"><span class="pill-auto-dd">A</span> 키 누르기</span></div>
+<div class="indent"><span class="b-auto"><span class="pill-auto-dd">A</span> 키 떼기</span></div>
+<div class="indent"><span class="b-auto"><span class="pill-auto-dd">Ctrl</span> 키 떼기</span></div>
+<div class="indent"><span class="b-auto"><span class="pill-auto-dd">Ctrl</span> 키 누르기</span></div>
+<div class="indent"><span class="b-auto"><span class="pill-auto-dd">C</span> 키 누르기</span></div>
+<div class="indent"><span class="b-auto"><span class="pill-auto-dd">C</span> 키 떼기</span></div>
+<div class="indent"><span class="b-auto"><span class="pill-auto-dd">Ctrl</span> 키 떼기</span></div>
+<div class="indent"><span class="b-var"><span class="pill-var">누적 AI 답변 ▼</span> 을(를) <span class="pill-text"><span class="pill-var">누적 AI 답변</span><span class="pill-str">/////</span><span class="pill-list-dd">인공지능 ▼ 리스트의 <span class="pill-var">번호</span> 번째 항목</span><span class="pill-str">에게 '</span><span class="pill-builtin">대답</span><span class="pill-str">'라고 질문하였고, 아래와 같은 답변을 받았습니다:</span><span class="pill-auto">복사한 내용</span></span> 로 정하기</span></div>
+<div class="indent"><span class="b-say"><span class="pill-var">번호</span><span class="pill-str">번째 인공지능이 답변을 완료했습니다.</span> 말하기</span></div>
+</div>
+<div class="c-foot"></div>
+</div>
+</div>
+</div>
+<div class="activity">
+<div class="activity-title">종합 의견 물어보기</div>
+<div class="block-code">
+<div><span class="b-define-hat"><span class="pill-name"><span class="pill-param">번호</span> 번째 인공지능에게 종합 의견 물어보기</span> 정의하기</span></div>
+<div><span class="b-say"><span class="pill-str">종합 의견을 물어보고 있습니다. 최종 결과를 확인해 주세요. 감사합니다.</span> 말하기</span></div>
+<div><span class="b-define">다음 탭 이동</span></div>
+<div><span class="b-loop"><span class="pill-var">대기 시간</span> 초 기다리기</span></div>
+<div><span class="b-auto"><span class="pill-list-dd">인공지능 ▼ 리스트의 <span class="pill-param">번호</span> 번째 항목</span> 글자 입력하기</span></div>
+<div><span class="b-auto"><span class="pill-auto-dd">Enter</span> 키 누르기</span></div>
+<div><span class="b-auto"><span class="pill-auto-dd">Enter</span> 키 떼기</span></div>
+<div><span class="b-loop"><span class="pill-var">대기 시간</span> 초 기다리기</span></div>
+<div><span class="b-auto"><span class="pill-var">누적 AI 답변</span><span class="pill-str">각 AI들의 답변 내용을 각각 3줄씩 요약하고, 종합적인 의견을 제시해 주세요.</span> 글자 입력하기</span></div>
+<div><span class="b-auto"><span class="pill-auto-dd">Enter</span> 키 누르기</span></div>
+<div><span class="b-auto"><span class="pill-auto-dd">Enter</span> 키 떼기</span></div>
+</div>
+</div>
+</div>
+
+<!-- ===== 보너스 2 — 오늘의 주인공 (w12-1 ~ w12-4) ===== -->
+<div class="page w12" id="w12-1">
+<span class="week-label">보너스 2</span>
+<h1>오늘의 주인공</h1>
+<div class="story">
+<p>국어 시간이었어요. 선생님이 물으셨어요.</p>
+<div class="dialogue"><p>"오늘은 누가 먼저 발표할까요?"</p></div>
+<p>교실이 조용해지고, 다들 슬그머니 눈을 피했어요. 그때 한 아이가 손을 번쩍 들었어요.</p>
+<div class="dialogue"><p>"선생님! 저희가 공정한 추첨 프로그램을 만들었어요. 컴퓨터가 무작위로 뽑아 주거든요!"<br>
+"오, 그러면 아무도 억울하지 않겠네. 한번 보여줄래?"</p></div>
+<p>4주차에서 배운 난수가 떠올랐거든요. 주사위를 굴리고 동전을 던지던 그 난수로, 사람도 무작위로 공정하게 뽑을 수 있어요. 한 번 뽑힌 사람은 명단에서 빼서, 같은 사람이 두 번 걸리지 않게 합니다.</p>
+</div>
+</div>
+
+<div class="page w12" id="w12-2">
+<span class="week-label">보너스 2</span>
+<h1>1장. 난수로 뽑기</h1>
+<div class="activity">
+<div class="activity-title">명단 준비</div>
+<div class="block-code">
+<div><span class="b-flag"><span style="color:#4CBF56;font-size:1.1em;">⚑</span> 클릭했을 때</span></div>
+<div><span class="b-list"><span class="pill-str">민준</span> 을(를) <span class="pill-list-dd">명단 ▼</span> 에 추가하기</span></div>
+<div><span class="b-list"><span class="pill-str">서연</span> 을(를) <span class="pill-list-dd">명단 ▼</span> 에 추가하기</span></div>
+<div><span class="b-list"><span class="pill-str">도윤</span> 을(를) <span class="pill-list-dd">명단 ▼</span> 에 추가하기</span></div>
+<div><span class="b-list"><span class="pill-str">하은</span> 을(를) <span class="pill-list-dd">명단 ▼</span> 에 추가하기</span></div>
+<div><span class="b-list"><span class="pill-str">지호</span> 을(를) <span class="pill-list-dd">명단 ▼</span> 에 추가하기</span></div>
+</div>
+</div>
+</div>
+
+<div class="page w12" id="w12-3">
+<span class="week-label">보너스 2</span>
+<h1>2장. 추첨 도구를 만들다</h1>
+<div class="activity">
+<div class="activity-title">추첨하기</div>
+<div class="block-code">
+<div><span class="b-define-hat"><span class="pill-name">추첨하기</span> 정의하기</span></div>
+<div class="c-block">
+<div class="c-head"><span class="b-if">만약 <span class="pill-cond"><span class="pill-list-dd">명단 ▼ 의 길이</span> = <span class="pill-str">0</span></span> (이)라면</span></div>
+<div class="c-body">
+<div class="indent"><span class="b-say"><span class="pill-builtin">빨간색 ▼</span> 으로 <span class="pill-str">모두 발표했어요! 다시 하려면 초록 깃발을 누르세요.</span> 말하기</span></div>
+</div>
+<div class="c-mid"><span class="b-if">아니면</span></div>
+<div class="c-body">
+<div class="indent"><span class="b-var"><span class="pill-var">번호 ▼</span> 을(를) <span class="pill-expr"><span class="pill-str">1</span> 부터 <span class="pill-list-dd">명단 ▼ 의 길이</span> 사이의 난수</span> 로 정하기</span></div>
+<div class="indent"><span class="b-var"><span class="pill-var">뽑힌이 ▼</span> 을(를) <span class="pill-list-dd">명단 ▼ 리스트의 <span class="pill-var">번호</span> 번째 항목</span> 로 정하기</span></div>
+<div class="indent"><span class="b-say"><span class="pill-str">두구두구두구...</span> 말하기</span></div>
+<div class="indent"><span class="b-loop"><span class="pill-str">1</span> 초 기다리기</span></div>
+<div class="indent"><span class="b-say"><span class="pill-builtin">초록색 ▼</span> 으로 <span class="pill-str">오늘의 주인공은 </span><span class="pill-var">뽑힌이</span> 말하기</span></div>
+<div class="indent"><span class="b-list"><span class="pill-var">번호</span> 번째 항목을 <span class="pill-list-dd">명단 ▼</span> 에서 삭제하기</span></div>
+</div>
+<div class="c-foot"></div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="page w12" id="w12-4">
+<span class="week-label">보너스 2</span>
+<h1>3장. 추첨하고, 완성</h1>
+<div class="activity">
+<div class="activity-title">메인 프로그램</div>
+<div class="block-code">
+<div><span class="b-flag"><span style="color:#4CBF56;font-size:1.1em;">⚑</span> 클릭했을 때</span></div>
+<div><span class="b-say"><span class="pill-str">발표자를 뽑아 볼까요?</span> 말하기</span></div>
+<div class="c-block c-block-loop">
+<div class="c-head"><span class="b-loop">무한 반복하기</span></div>
+<div class="c-body">
+<div class="indent"><span class="b-ask"><span class="pill-str">엔터를 누르면 추첨해요</span> 라고 묻고 기다리기</span></div>
+<div class="indent"><span class="b-define">추첨하기</span></div>
+</div>
+<div class="c-foot"></div>
+</div>
+</div>
+</div>
+</div>
+
+<!-- ===== 보너스 3 — 새 학기 새 자리 (w13-1 ~ w13-4) ===== -->
+<div class="page w13" id="w13-1">
+<span class="week-label">보너스 3</span>
+<h1>새 학기 새 자리</h1>
+<div class="story">
+<p>새 학기 첫날, 선생님이 칠판 앞에서 고민에 빠졌어요.</p>
+<div class="dialogue"><p>"자리를 새로 정해야 하는데... 누구를 어디에 앉힐까?"</p></div>
+<p>자리 정하기는 늘 말이 많아요. 누구는 앞자리가 좋고, 누구는 친한 친구 옆이 좋고. 그때 한 아이가 손을 들었어요.</p>
+<div class="dialogue"><p>"선생님, 저희가 자리배치 프로그램을 만들어 볼게요! 컴퓨터가 명단을 무작위로 섞어서 자리를 정해 주거든요."<br>
+"오, 그러면 공평하겠다. 한번 만들어 볼래?"</p></div>
+<p>보너스 2에서 발표자 한 명을 무작위로 뽑아 봤죠. 이번엔 한 명이 아니라 반 전체를 섞습니다. 한 명씩 무작위로 뽑아 새 목록으로 옮기기를 명단이 빌 때까지 반복하면, 새 목록에는 뒤섞인 순서로 반 전체가 담겨요.</p>
+</div>
+</div>
+
+<div class="page w13" id="w13-2">
+<span class="week-label">보너스 3</span>
+<h1>1장. 메인 프로그램</h1>
+<div class="activity">
+<div class="activity-title">메인 프로그램</div>
+<div class="block-code">
+<div><span class="b-flag"><span style="color:#4CBF56;font-size:1.1em;">⚑</span> 클릭했을 때</span></div>
+<div><span class="b-list"><span class="pill-str">민준</span> 을(를) <span class="pill-list-dd">원래명단 ▼</span> 에 추가하기</span></div>
+<div><span class="b-list"><span class="pill-str">서연</span> 을(를) <span class="pill-list-dd">원래명단 ▼</span> 에 추가하기</span></div>
+<div><span class="b-list"><span class="pill-str">도윤</span> 을(를) <span class="pill-list-dd">원래명단 ▼</span> 에 추가하기</span></div>
+<div><span class="b-list"><span class="pill-str">하은</span> 을(를) <span class="pill-list-dd">원래명단 ▼</span> 에 추가하기</span></div>
+<div><span class="b-list"><span class="pill-str">지호</span> 을(를) <span class="pill-list-dd">원래명단 ▼</span> 에 추가하기</span></div>
+<div><span class="b-list"><span class="pill-str">윤서</span> 을(를) <span class="pill-list-dd">원래명단 ▼</span> 에 추가하기</span></div>
+<div><span class="b-say"><span class="pill-str">새 학기 자리를 정해 볼까요?</span> 말하기</span></div>
+<div><span class="b-ask"><span class="pill-str">엔터를 누르면 자리를 섞어요</span> 라고 묻고 기다리기</span></div>
+<div><span class="b-define">자리섞기</span></div>
+<div><span class="b-define">자리보여주기</span></div>
+</div>
+</div>
+</div>
+
+<div class="page w13" id="w13-3">
+<span class="week-label">보너스 3</span>
+<h1>2장. 자리섞기 도구</h1>
+<div class="activity">
+<div class="activity-title">자리섞기</div>
+<div class="block-code">
+<div><span class="b-define-hat"><span class="pill-name">자리섞기</span> 정의하기</span></div>
+<div><span class="b-var"><span class="pill-var">번호 ▼</span> 을(를) <span class="pill-list-dd">원래명단 ▼ 의 길이</span> 로 정하기</span></div>
+<div class="c-block c-block-loop">
+<div class="c-head"><span class="b-loop"><span class="pill-var">번호</span> 번 반복하기</span></div>
+<div class="c-body">
+<div class="indent"><span class="b-var"><span class="pill-var">뽑은자리 ▼</span> 을(를) <span class="pill-expr"><span class="pill-str">1</span> 부터 <span class="pill-list-dd">원래명단 ▼ 의 길이</span> 사이의 난수</span> 로 정하기</span></div>
+<div class="indent"><span class="b-var"><span class="pill-var">뽑은이 ▼</span> 을(를) <span class="pill-list-dd">원래명단 ▼ 리스트의 <span class="pill-var">뽑은자리</span> 번째 항목</span> 로 정하기</span></div>
+<div class="indent"><span class="b-list"><span class="pill-var">뽑은이</span> 을(를) <span class="pill-list-dd">자리목록 ▼</span> 에 추가하기</span></div>
+<div class="indent"><span class="b-list"><span class="pill-var">뽑은자리</span> 번째 항목을 <span class="pill-list-dd">원래명단 ▼</span> 에서 삭제하기</span></div>
+</div>
+<div class="c-foot"></div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="page w13" id="w13-4">
+<span class="week-label">보너스 3</span>
+<h1>3장. 자리보여주기 도구</h1>
+<div class="activity">
+<div class="activity-title">자리보여주기</div>
+<div class="block-code">
+<div><span class="b-define-hat"><span class="pill-name">자리보여주기</span> 정의하기</span></div>
+<div><span class="b-say"><span class="pill-str">새 자리 배치</span> 말하기</span></div>
+<div><span class="b-var"><span class="pill-var">번호 ▼</span> 을(를) <span class="pill-str">1</span> 로 정하기</span></div>
+<div class="c-block c-block-loop">
+<div class="c-head"><span class="b-loop"><span class="pill-list-dd">자리목록 ▼ 의 길이</span> 번 반복하기</span></div>
+<div class="c-body">
+<div class="indent"><span class="b-say"><span class="pill-var">번호</span><span class="pill-str">번 자리: </span><span class="pill-list-dd">자리목록 ▼ 리스트의 <span class="pill-var">번호</span> 번째 항목</span> 말하기</span></div>
+<div class="indent"><span class="b-var"><span class="pill-var">번호 ▼</span> 을(를) <span class="pill-str">1</span> 만큼 바꾸기</span></div>
+</div>
+<div class="c-foot"></div>
+</div>
+</div>
+</div>
+</div>
 </div><!-- end .main -->
 <script>
 // 스크롤 탑 버튼
